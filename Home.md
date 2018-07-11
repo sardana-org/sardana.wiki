@@ -6,25 +6,24 @@ This wiki is intended for community-contributed documentation about Sardana. Ple
 
 ## Official Sardana Docs
 
-Please find the official Sardana documentation [here](https://sardana-controls.org)
+Please find the official Sardana documentation at [www.sardana-controls.org](https://www.sardana-controls.org)
 
 ## Sardana Workshops
 
 Space dedicated to the collection of the different materials generated during the Sardana Workshops.
 
+* [Sardana Workshop 2015 at DESY](https://github.com/sardana-org/sardana-followup/tree/master/20150610-DESY)
+* [Sardana Workshop 2018](https://github.com/sardana-org/sardana-followup/tree/master/20180605-Prague) satellite to the Tango Meeting 2018 at ELI-Beamlines
 
 ## Sardana Followup Meetings
 
-Approximately once a month, a Sardana Followup Meeting is held by the Sardana integrators. Here we link the outcome of those meetings.
-
-- [General Repository](https://github.com/sardana-org/sardana-followup)
+Approximately once a month, a Sardana Followup Meeting is held. We upload the outcome of those meetings to the [sardana-followup](https://github.com/sardana-org/sardana-followup) repository.
 
 ## Contributed documents
 
 - [[Recipes]]
 
-## Training's
+## Trainings
 
-Here we collect the materials generated for Sardana Training's.
-
-- [Collection of Jupyter Notebooks](https://github.com/sardana-org/sardana-training)
+* [Sardana training for users](https://github.com/sardana-org/sardana-training/tree/master/users)
+* [Sardana training for developers](https://github.com/sardana-org/sardana-training/tree/master/developers)
