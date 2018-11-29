@@ -22,6 +22,7 @@ Approximately once a month, a Sardana Followup Meeting is held. We upload the ou
 ## Contributed documents
 
 - [[Recipes]]
+- [[Try Sardana in 15 min using Docker]]
 
 ## Trainings
 
