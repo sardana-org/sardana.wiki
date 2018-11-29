@@ -36,5 +36,7 @@ simple copy&paste the output and report an
 
 Start another bash session inside of the container and start [spock](https://sardana-controls.org/users/spock.html) inside.
 
-Then simply continue reading the documentation at the same time exploring the 
+## Continue
+
+Simply continue reading the documentation at the same time exploring the 
 Sardana project within this docker environment. Enjoy!
