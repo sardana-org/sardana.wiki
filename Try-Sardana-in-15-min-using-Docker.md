@@ -38,5 +38,5 @@ Start another bash session inside of the container and start [spock](https://sar
 
 ## Continue
 
-Simply continue reading the documentation at the same time exploring the 
+Simply continue reading the documentation (from the spock chapter forward) at the same time exploring the 
 Sardana project within this docker environment. Enjoy!
