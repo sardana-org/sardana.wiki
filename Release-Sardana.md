@@ -1,5 +1,3 @@
-# How to release
-
 This is a guide for sardana release managers: it details the steps for making
 an official release.
 
