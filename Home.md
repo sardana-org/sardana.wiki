@@ -14,6 +14,7 @@ Space dedicated to the collection of the different materials generated during th
 
 * [Sardana Workshop 2015 at DESY](https://github.com/sardana-org/sardana-followup/tree/master/20150610-DESY)
 * [Sardana Workshop 2018](https://github.com/sardana-org/sardana-followup/tree/master/20180605-Prague) satellite to the Tango Meeting 2018 at ELI-Beamlines
+* [Sardana Workshop 2019](https://github.com/sardana-org/sardana-followup/tree/master/20190603-DESY) satellite to the Tango Meeting 2019 at DESY
 
 ## Sardana Followup Meetings
 
@@ -21,9 +22,14 @@ Approximately once a month, a Sardana Followup Meeting is held. We upload the ou
 
 ## Contributed documents
 
-- [[Recipes]]
-- [[Try Sardana in 15 min using Docker]]
 - [SARDANA: new features and developments](https://indico.helmholtz-berlin.de/getFile.py/access?contribId=31&sessionId=1&resId=0&materialId=slides&confId=11) - contrubution to [Automation in Beamline Control and Data Acquisition](https://indico.helmholtz-berlin.de/conferenceDisplay.py?confId=11) workshop at BESSY.
+- [Sardana Status](https://indico.desy.de/indico/event/22850/material/slides/) - contribution to [Tango Meeting 2019](https://indico.desy.de/indico/event/22850/) at DESY 
+
+## How to ...
+
+- [[Try Sardana in 15 min using Docker]]
+- [[Release Sardana]] - for maintainers
+- [[Do manual tests]] - mostly for maintainers (used during the release process)
 
 ## Trainings
 
