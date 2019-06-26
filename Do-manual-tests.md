@@ -31,7 +31,8 @@ Hint: this list can be used as a template to be copy-pasted on a release manual 
 
 ### Test Sardana using Spock and expconf
 - [ ] Test interactive macros from spock e.g. `ask_for_moveable`, `ask_peak`
-  **Note**: On Windows there are known bugs. 
+  **Note**: On Windows there is printed RuntimeWarning about difference between
+  stdin and stdout encoding.
 - [ ] Execute `umvr` macro and verify that the position updates arrives.
 - [ ] In expconf configure scan files by setting ScanDir to: `/tmp/` on Linux
   `C:\Users\<username>\tmp` on Windows and ScanFile to: `demo1.h5, demo1.dat`.
