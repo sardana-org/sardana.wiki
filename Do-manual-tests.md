@@ -59,6 +59,8 @@ Hint: this list can be used as a template to be copy-pasted on a release manual 
 ### Test Sardana with TaurusGUI
 
 - [ ] Create the GUI using this [guide](https://sourceforge.net/p/sardana/wiki/Howto-GUI_creation)
+  * Pool name will be: `Pool_demo2_1`
+  * Your element names may be different (depending on free aliases in your Tango database)
 
 #### PMTV (PoolMotorTaurusValue)
 - [ ] Move motors from the slit panel in absolute and relative modes.
