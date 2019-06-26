@@ -1,0 +1,98 @@
+This is a check-list of manual tests. It is just orientative. Expand it
+at will. This list assumes a clean environment with all Sardana dependencies
+already installed and access to a Tango system with the TangoTest DS running.
+
+Hint: this list can be used as a template to be copy-pasted on a release manual test issues
+
+### Installation
+- [ ] Install Sardana (on Linux from the tar.gz : `pip install <tarball_artifact_URL>`
+  and on Windows from MSI)
+  **Note:** On openSuse 11.1 there are problems with pip, try `python setup
+  .py install`
+
+### Create testing environment and run testsuite
+- [ ] Start Pool demo2. In a console do `Pool demo2`.
+- [ ] Start MacroServer demo2 and connect to the Pool demo2.
+  In another console do: `MacroServer demo2`
+- [ ] Set MacroServer's MacroPath to point to the macro examples.
+  In another IPython console do:
+  `PyTango.DeviceProxy('macroserver/demo2/1').put_property({'MacroPath':'<path_to_sardana_installation_dir>/macroserver/macros/examples'})`
+  **Note:** Remember to use OS path separator e.g. '/' on Linux and '\' on 
+  Windows
+- [ ] Restart MacroServer e.g. Ctrl+C in the MacroServer's console and
+  start it again.
+- [ ] Create spock profile demo2. In another console do `spock --profile=demo2`
+- [ ] In spock run `sar_demo` macro.
+- [ ] Edit `<path_to_sardana_installation_dir>/sardanacustomsettings.py`
+  to point to the demo2 door e.g. `UNITTEST_DOOR_NAME = "door/demo2/1"`
+- [ ] Run testsuite. In another console do `sardanatestsuite`
+  **Note:** On openSuse 11.1 and Windows there are known problems with 
+  testsuite. Check previous release comments.
+
+### Test Sardana using Spock and expconf
+- [ ] Test interactive macros from spock e.g. `ask_for_moveable`, `ask_peak`
+  **Note**: On Windows there are known bugs. 
+- [ ] Execute `umvr` macro and verify that the position updates arrives.
+- [ ] In expconf configure scan files by setting ScanDir to: `/tmp/` on Linux
+  `C:\Users\<username>\tmp` on Windows and ScanFile to: `demo1.h5, demo1.dat`.
+- [ ] Configure online plot to show counters: On expconf GUI select for all
+  the counter channels, Plot Type 'Spectrum' and Plot Axes '\<mov\>'
+- [ ] Configure snapshot group: with a motor and the `sys/tg_test/1/ampli`
+  attribute.
+- [ ] Add the `sys/tg_test/1/double_scalar` attribute to the measurement
+  group.
+- [ ] Open online plot (This should ask to enable JsonRecorder, set it to true. Otherwise enable it in spock: `senv JsonRecorder True`).
+- [ ] Run step scan
+- [ ] Verify that records appear in spock output.
+- [ ] Verify that records were stored in scan files.
+- [ ] Verify that records were plotted on the online plot
+- [ ] Run `showscan` and access to the last scan data.
+- [ ] With `edmac` modify existing macro: `ask_peak` and run it to verify that the change
+  was applied.
+- [ ] With `edmac` create a new macro in a new macro library:
+  `edmac my_macro <path_to_sardana_installation_dir>/macroserver/macros/examples/my_macros.py`
+  and run it.
+  **Note:** Remember to use OS path separator e.g. '/' on Linux and '\' on 
+  Windows
+
+### Test Sardana with TaurusGUI
+
+- [ ] Create the GUI using this [guide](https://sourceforge.net/p/sardana/wiki/Howto-GUI_creation)
+
+#### PMTV (PoolMotorTaurusValue)
+- [ ] Move motors from the slit panel in absolute and relative modes.
+- [ ] Show expert view.
+- [ ] Show compact mode.
+
+#### macroexecutor
+- [ ] Execute `ascan` macro
+- [ ] Pause it in the middel and resume
+- [ ] Abort it
+- [ ] Add it to favorites
+- [ ] Run `lsm` macro
+- [ ] Execute `ascan` from favorites
+- [ ] Run `lsmac` macro
+- [ ] Execute `ascan` from history
+- [ ] Edit `dscan` macro in spock yellow line and run it
+- [ ] Restart macroexecutor application
+- [ ] Run `lsm` from history
+- [ ] Run `ascan` from favorites
+
+#### sequencer
+- [ ] Add `ascan` macro to the sequence
+- [ ] Add `lsct` macro as a `post-acq` hook of `ascan`
+- [ ] Add `dscan` macro to the sequence
+- [ ] Run the sequence
+- [ ] Save sequence to a file
+- [ ] Start new sequence
+- [ ] Load sequence from a files
+- [ ] Run the loaded sequence
+
+#### sardanaeditor
+**Note:** There are known bugs on CentOS and Windows
+- [ ] Open sardanaeditor with macroserver name as argument.
+- [ ] Browse macro libraries and open an existing macro.
+- [ ] Edit existing macro and save & apply chaneges.
+- [ ] Execute macro to see if changes were aplied.
+- [ ] Create a new macro using template.
+- [ ] Execute the newly created macro.
