@@ -88,6 +88,7 @@ Hint: this list can be used as a template to be copy-pasted on a release manual 
 - [ ] Run the sequence
 - [ ] Save sequence to a file
 - [ ] Start new sequence
+  **Note:** new sequences cannot always be created #305
 - [ ] Load sequence from a files
 - [ ] Run the loaded sequence
 
