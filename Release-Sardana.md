@@ -21,6 +21,10 @@ an official release.
 4. Create the release branch if it was not done already in the previous step
    and:
     1. Review and update the CHANGELOG.md if necessary. See [this](http://keepachangelog.com).
+       It is allways needed:
+       - move the Unreleased section to a new version section, adding a date.
+       - create a new Unreleased section
+       - update at the end of the file the links between the versions.
     2. Bump version using `bumpversion <major|minor|patch> && bumpversion release`
        (use [semver](http://semver.org/) criteria to choose amongst `major`,
        `minor` or `patch`. OPTIONAL: Sardana depends on Taurus, and the
