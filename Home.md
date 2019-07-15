@@ -29,7 +29,7 @@ Approximately once a month, a Sardana Followup Meeting is held. We upload the ou
 
 - [[Try Sardana in 15 min using Docker]]
 - [[Release Sardana]] - for maintainers
-- [[Do manual tests]] - mostly for maintainers (used during the release process)
+- [[Do manual tests|How to do manual tests]] - mostly for maintainers (used during the release process)
 
 ## Trainings
 
