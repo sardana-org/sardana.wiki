@@ -20,6 +20,7 @@ Let's analyze an example of the IcePAP motion controller. Currently we have deve
 We believe that having all related plugins in one project gives the following benefits
 * reduces the overhead of project administration maintenance 
 * facilitates the related plugins discovery - everything in one place
+* no need to handle version dependencies between projects (e.g. a given version of a macro depends on a given version of a controller)
 
 So we could recommend to organize in one single project all types of plugins related to each other by some characteristic. The characteristic examples could be:
 * hardware/instrument type e.g. IcePAP motor controller, HKL
@@ -61,13 +62,27 @@ from sardana_icepap.ctrl import IcePAPMotorController
 from sardana_icepap.macro import ipap_homing
 ```
 
+In order to enable this plugins in Sardana using the current plugin system you would need to configure the following properties (based on Debian directory structure):
+
+`PoolPath = /usr/lib/python/3.5/dist-packages/sardana_<name>/ctrl`
+`MacroPath = /usr/lib/python/3.5/dist-packages/sardana_<name>/macro`
+`RecorderPath = /usr/lib/python/3.5/dist-packages/sardana_<name>/recorder`
+
+or of the project is not installed but only cloned:
+
+`PoolPath = <workspace>/sardana-name/sardana_<name>/ctrl`
+`MacroPath = <workspace>/sardana_<name>/macro`
+`RecorderPath = <workspace>/sardana_<name>/recorder`
+
+where <workspace> is the directory where you have cloned the project.
+
 ## Dependencies in the same project?
 
 Sometimes, within the same project, different plugins organized in different files/modules, reuse the same code. A good design decision is to separate this common code into a dedicated python module and use it as a dependency of the plugins. These dependency modules could be still part of the plugin project. This will certainly reduce the project maintenance overhead. But in other cases, where these dependecy is also used by another applications (not Sardana plugins) it has more sense to move them to a dedicated project.
 
 # Example of project organization
 
-Taking into account the above discussion, we believe that the following project organization fits pretty well to many of the scanarios.
+Taking into account the above discussion, we believe that the following project organization fits pretty well to many  scanarios.
 
 The project top directory name (as well as the project name) could be `sardana-<name>` where <name> is the characteristic which groups the plugins or any other identifying name e.g. `sardana-bl01`, `sardana-icepap`, etc.
 
