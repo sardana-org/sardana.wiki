@@ -63,7 +63,7 @@ from sardana_icepap.macro import ipap_homing
 
 ## Dependencies in the same project?
 
-Sometimes, within the same project, different plugins organized in different files/modules, reuse the same code. A good design decision is to separate them into a dedicated python module and use it as a dependency of the plugins. These dependency modules could be still part of the plugin project. This will certainly reduce the project maintenance overhead. But in other cases, where these dependecy is also used by another applications (not Sardana plugins) it has more sense to move them to a dedicated project.
+Sometimes, within the same project, different plugins organized in different files/modules, reuse the same code. A good design decision is to separate this common code into a dedicated python module and use it as a dependency of the plugins. These dependency modules could be still part of the plugin project. This will certainly reduce the project maintenance overhead. But in other cases, where these dependecy is also used by another applications (not Sardana plugins) it has more sense to move them to a dedicated project.
 
 # Example of project organization
 
