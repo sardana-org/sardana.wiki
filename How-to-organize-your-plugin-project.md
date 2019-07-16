@@ -8,7 +8,9 @@ Used terminology:
 
 [SEP16](https://github.com/reszelaz/sardana/blob/76e709580122f481aa17bb0457ea42f541fd5a68/doc/source/sep/SEP16.md) leaves to the plugin developer the decission on how to organize the project. However based on years of experience of developing Sardana plugins we have observed common patterns and questions that emerge to the developer on how to organize the project. This document does not give neither clear answers nor rules but analyzes the possible scenarios and share the lessons learnt.
 
-# Question 1: Single project or multiple projects?
+# Discussion
+
+## Single project or multiple projects?
 
 Let's analyze an example of the IcePAP motion controller. Currently we have developed one motor controller and one trigger/gate controller as well as a set of macros for the IcePAP motion controller. You could either organize this project(s) in the following way:
 * one project for motor controller, another one for trigger/gate controller and one common for all the macros
@@ -25,7 +27,7 @@ So we could recommend to organize in one single project all types of plugins rel
 * generic plugins for a control system e.g. Tango, EPICS, Lima
 * generic plugins for a given type (and family) e.g. pseudo motors, recorders
 
-# Question 2: Plugins as ordinary python modules?
+## Plugins as ordinary python modules?
 
 Currently some types of plugins, for example macros, can not be directly imported in python. This is because they are tightly bound to the Sardana plugin system. Furthermore the current plugin system in Sardana does not require the plugins to be python modules - these just need to be files with python code and `.py` extension.
 
@@ -59,7 +61,7 @@ from sardana_icepap.ctrl import IcePAPMotorController
 from sardana_icepap.macro import ipap_homing
 ```
 
-# Question 3: Dependencies in the same project?
+## Dependencies in the same project?
 
 Sometimes, within the same project, different plugins organized in different files/modules, reuse the same code. A good design decision is to separate them into a dedicated python module and use it as a dependency of the plugins. These dependency modules could be still part of the plugin project. This will certainly reduce the project maintenance overhead. But in other cases, where these dependecy is also used by another applications (not Sardana plugins) it has more sense to move them to a dedicated project.
 
