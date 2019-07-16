@@ -27,7 +27,7 @@ Approximately once a month, a Sardana Followup Meeting is held. We upload the ou
 
 ## How to ...
 
-- [[Try Sardana in 15 min using Docker|How to try Sardana in 15 min using Docker]]
+- [[Try Sardana using Docker|How to try Sardana using Docker]]
 - [[Release Sardana|How to release Sardana]] - for maintainers
 - [[Do manual tests|How to do manual tests]] - mostly for maintainers (used during the release process)
 
