@@ -24,3 +24,35 @@ So we could recommend to organize in one single project all types of plugins rel
 * specific system e.g. beamline, laboratory
 * generic plugins for a control system e.g. Tango, EPICS, Lima
 * generic plugins for a given type (and family) e.g. pseudo motors, recorders
+
+Currently some types of plugins, for example macros, can not be directly imported in python. This is because they are tightly bound to the Sardana plugin system. Furthermore the current plugin system in Sardana does not require the plugins to be python modules - these just need to be files with python code and `.py` extension.
+
+On the other hand, the controller plugins are actually directly usable in Python:
+
+```
+In [1]: from sardana.pool.poolcontrollers.DummyMotorController import DummyMotorController
+
+In [2]: dmotctrl = DummyMotorController()
+
+In [3]: dmotctrl = DummyMotorController("test", {})
+
+In [4]: dmotctrl.AddDevice(1)
+
+In [5]: dmotctrl.ReadOne(1)
+Out[5]: SardanaValue(value=0, timestamp=1563288438.98)
+```
+
+Taking into account our long term plan to unify the plugin system in Taurus and Sardana - see [TEP13](https://github.com/taurus-org/taurus/blob/develop/doc/source/tep/TEP13.md) and the current Proof-of-Concept implementation of the [`taurus.qt.qtgui`](https://github.com/taurus-org/taurus/blob/develop/lib/taurus/qt/qtgui/__init__.py) and [taurus_pyqtgraph](https://github.com/taurus-org/taurus_pyqtgraph/blob/master/setup.py) we belive that organizing the projects in the way that plugins itself will reside in orginary python modules is a good step forward.
+
+The module naming is totally open but we strongly recommend to use the top level module name: `sardana_<name>` where `<name>` identifies your plugin or family of plugins e.g. `sardana_icepap`. If in the project there are multiple types of plugins, e.g. macros, controllers and widgets we recommend an intermediate python sub-module per type of plugins:
+* `sardana_<name>.macro`
+* `sardana_<name>.ctrl`
+* `sardana_<name>.recorder`
+* `sardana_<name>.gui`
+
+Following this recomendation, and the sardana-icepap project example we could imagine the following code:
+
+```python
+from sardana_icepap.ctrl import IcePAPMotorController
+from sardana_icepap.macro import ipap_homing
+```
