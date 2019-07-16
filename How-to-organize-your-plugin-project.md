@@ -62,3 +62,38 @@ from sardana_icepap.macro import ipap_homing
 # Question 3: Dependencies in the same project?
 
 Sometimes, within the same project, different plugins organized in different files/modules, reuse the same code. A good design decision is to separate them into a dedicated python module and use it as a dependency of the plugins. These dependency modules could be still part of the plugin project. This will certainly reduce the project maintenance overhead. But in other cases, where these dependecy is also used by another applications (not Sardana plugins) it has more sense to move them to a dedicated project.
+
+# Example of project organization
+
+Taking into account the above discussion, we believe that the following project organization fits pretty well to many of the scanarios.
+
+The project top directory name (as well as the project name) could be `sardana-<name>` where <name> is the characteristic which groups the plugins or any other identifying name e.g. `sardana-bl01`, `sardana-icepap`, etc.
+
+```
+├──setup.py
+└──sardana_<name>
+   ├──__init__.py
+   ├──ctrl
+   │  ├──__init__.py
+   │  └──foo.py (with FooMotorCtrl class)
+   ├──macro
+   │  ├──__init__.py
+   │  └──bar.py (with bar_procedure function)
+   ├──recorder
+   │  ├──__init__.py
+   │  └──baz.py (with BazRecorder class)
+   ├──gui
+   │  ├──__init__.py
+   │  └──qux.py (with QuxWidget class)
+   └──fred.py (optional)
+```
+
+For very simple cases, we could directly program plugins in the plugin type module e.g. ctrl or macro:
+
+```
+├──setup.py
+└──sardana_<name>
+   ├──__init__.py
+   ├──ctrl.py (with FooMotorCtrl class)
+   └──macro.py (with bar_procedure function)
+```
