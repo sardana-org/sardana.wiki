@@ -7,8 +7,6 @@ Hint: this list can be used as a template to be copy-pasted on a release manual 
 ### Installation
 - [ ] Install Sardana (on Linux from the tar.gz : `pip install <tarball_artifact_URL>`
   and on Windows from MSI)
-  **Note:** On openSuse 11.1 there are problems with pip, try `python setup
-  .py install`
 
 ### Create testing environment and run testsuite
 - [ ] Start Pool demo2. In a console do `Pool demo2`.
@@ -57,10 +55,33 @@ Hint: this list can be used as a template to be copy-pasted on a release manual 
   Windows
 
 ### Test Sardana with TaurusGUI
-
-- [ ] Create the GUI using this [guide](https://sourceforge.net/p/sardana/wiki/Howto-GUI_creation)
-  * Pool name will be: `Pool_demo2_1`
-  * Your element names may be different (depending on free aliases in your Tango database)
+- [ ] Create a new GUI from scratch using TaurusGUI: `$ taurus newgui`
+  - project page: directory = "/home/<user>/mygui"
+  - general settings page: GUI Name = "MyGui"
+  - custom logo: NEXT
+  - synoptics page: NEXT
+  - MacroServer Info page: Enable sardana Communication and select `demo2` MS and Door name
+  - Instruments from Pool page: Yes
+  - the rest of the pages, NEXT...NEXT...NEXT...FINISH
+  - note the message about installing the GUI!
+- [ ] install the GUI
+- [ ] launch the GUI: `$ MyGui`
+- [ ] say yes to enable json
+- [ ] set a nice panel layout
+- [ ] Create and configure instrumentes in spock, note that the element names may be different:
+    ```
+    Pool_demo2_1.CreateInstrument(['/slit','NXcollimator'])
+    mot01.instrument = '/slit'
+    mot02.instrument = '/slit'
+    gap01.instrument = '/slit'
+    offset01.instrument = '/slit'
+    Pool_demo2_1.CreateInstrument(['/mirror','NXmirror'])
+    mot03.instrument = '/mirror'
+    mot04.instrument = '/mirror'
+    Pool_demo2_1.CreateInstrument(['/monitor','NXmonitor'])
+    ct01.instrument = '/monitor'
+    ```
+- [ ] Restart the GUI
 
 #### PMTV (PoolMotorTaurusValue)
 - [ ] Move motors from the slit panel in absolute and relative modes.
@@ -91,6 +112,16 @@ Hint: this list can be used as a template to be copy-pasted on a release manual 
   **Note:** new sequences cannot always be created #305
 - [ ] Load sequence from a files
 - [ ] Run the loaded sequence
+
+#### MacroButton
+
+- [ ] Start macrobutton:
+     ```console
+     python3 -m sardana.taurus.qt.qtgui.extra_macroexecutor.macrobutton door_demo2_1
+     ```
+- [ ] Execute `lsmac` macro with default parameter value for filter (`.*`).
+- [ ] Execute `ascanct` macro.
+- [ ] Execute `ascan` macro and stop it with the macrobutton (after prior pausing and confirming stopping in the pop-up).
 
 #### sardanaeditor
 **Note:** There are known bugs on CentOS and Windows
