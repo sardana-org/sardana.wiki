@@ -64,9 +64,9 @@ from sardana_icepap.macro import ipap_homing
 
 In order to enable this plugins in Sardana using the current plugin system you would need to configure the following properties (based on Debian directory structure):
 
-`PoolPath = /usr/lib/python/3.5/dist-packages/sardana_<name>/ctrl`
-`MacroPath = /usr/lib/python/3.5/dist-packages/sardana_<name>/macro`
-`RecorderPath = /usr/lib/python/3.5/dist-packages/sardana_<name>/recorder`
+`PoolPath = /usr/lib/python/3.5/dist-packages/sardana_<name>/ctrl`<br>
+`MacroPath = /usr/lib/python/3.5/dist-packages/sardana_<name>/macro`<br>
+`RecorderPath = /usr/lib/python/3.5/dist-packages/sardana_<name>/recorder`<br>
 
 or of the project is not installed but only cloned:
 
