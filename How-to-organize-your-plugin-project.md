@@ -70,9 +70,9 @@ In order to enable this plugins in Sardana using the current plugin system you w
 
 or of the project is not installed but only cloned:
 
-`PoolPath = <workspace>/sardana-name/sardana_<name>/ctrl`
-`MacroPath = <workspace>/sardana_<name>/macro`
-`RecorderPath = <workspace>/sardana_<name>/recorder`
+`PoolPath = <workspace>/sardana-name/sardana_<name>/ctrl`<br>
+`MacroPath = <workspace>/sardana_<name>/macro`<br>
+`RecorderPath = <workspace>/sardana_<name>/recorder`<br>
 
 where <workspace> is the directory where you have cloned the project.
 
