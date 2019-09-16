@@ -12,9 +12,9 @@ Please find the official Sardana documentation at [www.sardana-controls.org](htt
 
 Space dedicated to the collection of the different materials generated during the Sardana Workshops.
 
-* [Sardana Workshop 2015 at DESY](https://github.com/sardana-org/sardana-followup/tree/master/20150610-DESY)
-* [Sardana Workshop 2018](https://github.com/sardana-org/sardana-followup/tree/master/20180605-Prague) satellite to the Tango Meeting 2018 at ELI-Beamlines
 * [Sardana Workshop 2019](https://github.com/sardana-org/sardana-followup/tree/master/20190603-DESY) satellite to the Tango Meeting 2019 at DESY
+* [Sardana Workshop 2018](https://github.com/sardana-org/sardana-followup/tree/master/20180605-Prague) satellite to the Tango Meeting 2018 at ELI-Beamlines
+* [Sardana Workshop 2015 at DESY](https://github.com/sardana-org/sardana-followup/tree/master/20150610-DESY)
 
 ## Sardana Followup Meetings
 
