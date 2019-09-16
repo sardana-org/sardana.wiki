@@ -32,5 +32,5 @@
 7. Push the modifications to your fork and create a Pull Request [PR].
 
 8. Whenever the hotfix PR gets accepted into master two more actions needs to be done manually:
-   * tag master with the hotfix version number e.g. `git tag -a 2.8.1`
+   * tag master with the hotfix version number e.g. `git tag -a 2.8.1` and push the tag to the upstream
    * the hotfix branch gets manually merged into develop
