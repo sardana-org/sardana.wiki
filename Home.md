@@ -37,3 +37,5 @@ Approximately once a month, a Sardana Followup Meeting is held. We upload the ou
 
 * [Sardana training for users](https://github.com/sardana-org/sardana-training/tree/master/users)
 * [Sardana training for developers](https://github.com/sardana-org/sardana-training/tree/master/developers)
+
+And last but not least, please visit the [[Recipes]] page to find miscellaneous useful information e.g., scripts, snippets, hints, ...
