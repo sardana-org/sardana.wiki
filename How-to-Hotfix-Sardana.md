@@ -29,4 +29,6 @@
 
 6. Modify the CHANGELOG.md, see [this](http://keepachangelog.com), and commit your changes.
 
-7. Push the modifications to your fork and create a Pull Request.
+7. Push the modifications to your fork and create a Pull Request [PR].
+
+8. Whenever the hotfix PR gets accepted into master, the hotfix branch gets manually merged into develop.
