@@ -22,8 +22,8 @@ Approximately once a month, a Sardana Followup Meeting is held. We upload the ou
 
 ## Contributed documents
 
-- [SARDANA: new features and developments](https://indico.helmholtz-berlin.de/getFile.py/access?contribId=31&sessionId=1&resId=0&materialId=slides&confId=11) - contrubution to [Automation in Beamline Control and Data Acquisition](https://indico.helmholtz-berlin.de/conferenceDisplay.py?confId=11) workshop at BESSY.
 - [Sardana Status](https://indico.desy.de/indico/event/22850/material/slides/) - contribution to [Tango Meeting 2019](https://indico.desy.de/indico/event/22850/) at DESY (unzip and look for 2019DESY/3_UserInterfaces/SardanaStatus.pdf)
+- [SARDANA: new features and developments](https://indico.helmholtz-berlin.de/getFile.py/access?contribId=31&sessionId=1&resId=0&materialId=slides&confId=11) - contrubution to [Automation in Beamline Control and Data Acquisition](https://indico.helmholtz-berlin.de/conferenceDisplay.py?confId=11) workshop at BESSY.
 
 ## How to ...
 
