@@ -44,5 +44,6 @@ The purpose of this wiki page is to collect different recipes useful for the Sar
   Thread 37 (Thread 0x7fa8e7fff700 (LWP 2039)):
   #0  0x00007fa97c8990c3 in epoll_wait () at ../sysdeps/unix/syscall-template.S:84
   #1  0x00007fa95c91e914 in ?? () from /usr/lib/x86_64-linux-gnu/libzmq.so.5
+  [...]
   ```
 
