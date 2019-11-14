@@ -20,7 +20,8 @@
    strings) and `src/sardana/requirements.py` (`__requires__` dictionary
    and taurus.core value).
 
-3. The version numbers used in the man pages of the Sardana scripts are
+3. **In version > 3 this step is not needed anymore - man pages are static.**
+   The version numbers used in the man pages of the Sardana scripts are
    bumped (you may use `taurus/doc/makeman` script executing it from the
    doc directory e.g. `sardana/doc`) and committing the changes.
    There is a known [problem with the spock version number](https://github.com/sardana-org/sardana/issues/518).
