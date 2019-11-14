@@ -32,13 +32,9 @@ an official release.
        other dependencies are specified in: `setup.py` (requires list of
        strings) and `src/sardana/requirements.py` (`__requires__` dictionary
        and taurus.core value).
-    3. The version numbers used in the man pages of the Sardana scripts are
-       bumped (you may use `taurus/doc/makeman` script executing it from the
-       doc directory e.g. `sardana/doc`) and committing the changes.
-       There is a known [problem with the spock version number](https://github.com/sardana-org/sardana/issues/518).
-    4. In the code use version number instead of milestone in deprecation
+    3. In the code use version number instead of milestone in deprecation
        warnings (if any) e.g. replace *Jul18* with *2.5.0*.
-    5. Create a PR to merge the `release-XXX` against the **`master`** branch
+    4. Create a PR to merge the `release-XXX` against the **`master`** branch
        of the sardana-org repo
 5. Request reviews in the PR from at least one integrator from each
    participating institute. The master branch is protected, so the reviews need
