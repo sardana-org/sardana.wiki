@@ -22,6 +22,7 @@ Approximately once a month, a Sardana Followup Meeting is held. We upload the ou
 
 ## Contributed documents
 
+- Generic Data Acquisition Interfaces and Processes in Sardana ([paper](http://icalepcs2019.vrws.de/papers/mopha121.pdf) + [poster](http://icalepcs2019.vrws.de/posters/mopha121_poster.pdf)) - contribution to [ICALEPCS 2019](https://icalepcs2019.bnl.gov/)
 - [Sardana Status](https://indico.desy.de/indico/event/22850/material/slides/) - contribution to [Tango Meeting 2019](https://indico.desy.de/indico/event/22850/) at DESY (unzip and look for 2019DESY/3_UserInterfaces/SardanaStatus.pdf)
 - [SARDANA: new features and developments](https://indico.helmholtz-berlin.de/getFile.py/access?contribId=31&sessionId=1&resId=0&materialId=slides&confId=11) - contrubution to [Automation in Beamline Control and Data Acquisition](https://indico.helmholtz-berlin.de/conferenceDisplay.py?confId=11) workshop at BESSY.
 
