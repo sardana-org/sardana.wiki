@@ -84,9 +84,18 @@ Hint: this list can be used as a template to be copy-pasted on a release manual 
 - [ ] Restart the GUI
 
 #### PMTV (PoolMotorTaurusValue)
-- [ ] Move motors from the slit panel in absolute and relative modes.
-- [ ] Show expert view.
-- [ ] Show compact mode.
+- [ ] Open a `taurus form` with all slit related motors
+- [ ] Activate compact mode
+  - Move all motors with absolute and relative mode
+  - Stop a motor in the middle of it's movement with the stop button
+- [ ] Activate normal mode (deactivate compact)
+  - Move all motors with absolute and relative mode
+  - Stop a motor in the middle of it's movement with the stop button
+- [ ] Activate expert mode
+  - Define slit motors limits while the form is open. Expert mode buttons and limit indicators should switch from grey to active colors
+  - Check every motor limit with expert buttons
+- [ ] Move a few motors using absolute and the apply button
+- [ ] Reset absolute blue values
 
 #### macroexecutor
 - [ ] Execute `ascan` macro
