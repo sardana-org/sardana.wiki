@@ -30,7 +30,7 @@
 
 6. Modify the CHANGELOG.md, see [this](http://keepachangelog.com), and commit your changes.
 
-7. Push the modifications to your fork and create a Pull Request [PR].
+7. Push the modifications to your fork and create a Pull Request [PR] to master branch.
 
 8. Whenever the hotfix PR gets accepted into master two more actions needs to be done manually:
    * tag master with the hotfix version number e.g. `git tag -a 2.8.1` and push the tag to the upstream
