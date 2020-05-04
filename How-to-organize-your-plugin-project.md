@@ -37,14 +37,12 @@ On the other hand, the controller plugins are actually directly usable in Python
 ```
 In [1]: from sardana.pool.poolcontrollers.DummyMotorController import DummyMotorController
 
-In [2]: dmotctrl = DummyMotorController()
+In [2]: dmotctrl = DummyMotorController("test", {})
 
-In [3]: dmotctrl = DummyMotorController("test", {})
+In [3]: dmotctrl.AddDevice(1)
 
-In [4]: dmotctrl.AddDevice(1)
-
-In [5]: dmotctrl.ReadOne(1)
-Out[5]: SardanaValue(value=0, timestamp=1563288438.98)
+In [4]: dmotctrl.ReadOne(1)
+Out[4]: SardanaValue(value=0, timestamp=1563288438.98)
 ```
 
 Taking into account our long term plan to unify the plugin system in Taurus and Sardana - see [TEP13](https://github.com/taurus-org/taurus/blob/develop/doc/source/tep/TEP13.md) and the current Proof-of-Concept implementation of the [`taurus.qt.qtgui`](https://github.com/taurus-org/taurus/blob/develop/lib/taurus/qt/qtgui/__init__.py) and [taurus_pyqtgraph](https://github.com/taurus-org/taurus_pyqtgraph/blob/master/setup.py) we belive that organizing the projects in the way that plugins itself will reside in orginary python modules is a good step forward.
