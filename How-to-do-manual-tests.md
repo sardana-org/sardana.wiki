@@ -14,7 +14,7 @@ Hint: this list can be used as a template to be copy-pasted on a release manual 
   In another console do: `MacroServer demo2`
 - [ ] Set MacroServer's MacroPath to point to the macro examples.
   In another IPython console do:
-  `PyTango.DeviceProxy('macroserver/demo2/1').put_property({'MacroPath':'<path_to_sardana_installation_dir>/macroserver/macros/examples'})`
+  `tango.DeviceProxy('macroserver/demo2/1').put_property({'MacroPath':'<path_to_sardana_installation_dir>/macroserver/macros/examples'})`
   **Note:** Remember to use OS path separator e.g. '/' on Linux and '\' on 
   Windows
 - [ ] Restart MacroServer e.g. Ctrl+C in the MacroServer's console and
