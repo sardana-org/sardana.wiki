@@ -64,24 +64,10 @@ Hint: this list can be used as a template to be copy-pasted on a release manual 
   - Instruments from Pool page: Yes
   - the rest of the pages, NEXT...NEXT...NEXT...FINISH
   - note the message about installing the GUI!
-- [ ] install the GUI
+- [ ] install the GUI with pip
 - [ ] launch the GUI: `$ MyGui`
-- [ ] say yes to enable json
+- [ ] say yes to enable json (if not done yet)
 - [ ] set a nice panel layout
-- [ ] Create and configure instrumentes in spock, note that the element names may be different:
-    ```
-    Pool_demo2_1.CreateInstrument(['/slit','NXcollimator'])
-    mot01.instrument = '/slit'
-    mot02.instrument = '/slit'
-    gap01.instrument = '/slit'
-    offset01.instrument = '/slit'
-    Pool_demo2_1.CreateInstrument(['/mirror','NXmirror'])
-    mot03.instrument = '/mirror'
-    mot04.instrument = '/mirror'
-    Pool_demo2_1.CreateInstrument(['/monitor','NXmonitor'])
-    ct01.instrument = '/monitor'
-    ```
-- [ ] Restart the GUI
 
 #### PMTV (PoolMotorTaurusValue)
 - [ ] Open a `taurus form` with all slit related motors
