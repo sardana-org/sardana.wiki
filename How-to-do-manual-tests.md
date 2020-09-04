@@ -121,6 +121,9 @@ Hint: this list can be used as a template to be copy-pasted on a release manual 
 #### sardanaeditor
 **Note:** There are known bugs on CentOS and Windows
 - [ ] Open sardanaeditor with macroserver name as argument.
+     ```
+     python3 -m sardana.taurus.qt.qtgui.extra_sardana.sardanaeditor MS_demo2_1
+     ```
 - [ ] Browse macro libraries and open an existing macro.
 - [ ] Edit existing macro and save & apply chaneges.
 - [ ] Execute macro to see if changes were aplied.
