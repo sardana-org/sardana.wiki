@@ -23,7 +23,7 @@ Hint: this list can be used as a template to be copy-pasted on a release manual 
 - [ ] In spock run `sar_demo` macro.
 - [ ] Edit `<path_to_sardana_installation_dir>/sardanacustomsettings.py`
   to point to the demo2 door e.g. `UNITTEST_DOOR_NAME = "door/demo2/1"`
-- [ ] Run testsuite. In another console do `sardanatestsuite`
+- [ ] Run testsuite. In another console do `pytest <path_to_sardana_installation_dir>`
   **Note:** On openSuse 11.1 and Windows there are known problems with 
   testsuite. Check previous release comments.
 
