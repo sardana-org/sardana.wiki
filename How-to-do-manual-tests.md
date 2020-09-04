@@ -5,7 +5,7 @@ already installed and access to a Tango system with the TangoTest DS running.
 Hint: this list can be used as a template to be copy-pasted on a release manual test issues
 
 ### Installation
-- [ ] Install Sardana (on Linux from the tar.gz : `pip install <tarball_artifact_URL>`
+- [ ] Install Sardana (on Linux from the tar.gz : `pip3 install <tarball_artifact_URL>` (in conda use `pip`) 
   and on Windows from MSI)
 
 ### Create testing environment and run testsuite
