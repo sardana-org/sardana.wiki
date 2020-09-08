@@ -23,7 +23,6 @@ an official release.
     1. Review and update the CHANGELOG.md if necessary. See [this](http://keepachangelog.com).
        It is allways needed:
        - move the Unreleased section to a new version section, adding the date
-       - create a new Unreleased section
        - update at the end of the file the links between the versions
     2. Bump version using `bumpversion <major|minor|patch> && bumpversion release`
        (use [semver](http://semver.org/) criteria to choose amongst `major`,
@@ -40,8 +39,8 @@ an official release.
    participating institute. The master branch is protected, so the reviews need
    to be cleared (or dismissed with an explanation) before the release can be
    merged.
-6. Create issues for the manual tests on the different operating systems (Debian, CentOS, Windows,
-   and openSuse) with the check list [below](https://github.com/sardana-org/sardana/blob/develop/doc/how_to_release.md).
+6. Create issues for the manual tests on the different operating systems (Debian, CentOS, Windows)
+   with the check list [below](https://github.com/sardana-org/sardana/blob/develop/doc/how_to_release.md).
    You may use the CI artifacts (e.g., from appveyor) and post the results in the comments
    of the corresponding issue.
 7. Once all reviews are cleared, update the date of the release in the
