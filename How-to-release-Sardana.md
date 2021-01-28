@@ -1,6 +1,25 @@
 This is a guide for sardana release managers: it details the steps for making
 an official release.
 
+## Release managers
+
+Within the community we share the workload of the release management by
+rotating the release managers role. Each release has two release managers
+from different institutes.
+
+In the below table you can find the release managers of the previous releases:
+
+
+
+| Release | Manager#1 | Manager#2 |
+| -------- | -------- | -------- |
+| Jan21     | ALBA (Zibi)     | SOLARIS (Michal)     |
+| Jul20     | MAXIV (Aureo)     | ALBA (Zibi)     |
+| Jan20 - skipped     |      |      |
+| Jul19     | DESY (Teresa)     | MAXIV (Antonio)     |
+| Jan19     | SOLARIS (Grzegorz)     | DESY (Teresa)     |
+| Jul18     | ALBA (Zibi)     | SOLARIS (Grzegorz)     |
+
 ## The release process
 
 1. During all the development, use the Milestones to keep track of the intended
