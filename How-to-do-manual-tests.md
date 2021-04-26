@@ -127,6 +127,15 @@ For each of the channels repeat the following:
 - [ ] Execute `ascanct` macro.
 - [ ] Execute `ascan` macro and stop it with the macrobutton (after prior pausing and confirming stopping in the pop-up).
 
+#### QtSpock
+
+- [ ] Create default Spock profile (QtSpock requires it): `spock` and connect to `Door_demo2_1`.
+- [ ] Open QtSpock: `python -m sardana.taurus.qt.qtgui.extra_sardana.qtspock`
+- [ ] Execute `lsm`
+- [ ] Execute a ascan
+- [ ] Stop scan execution with Ctrl+C
+- [ ] Execute plotting macro examples e.g. `J0_plot` (it's buggy and appears twice, once in the qtconsole, and once in the pop-up dialog)
+
 #### sardanaeditor
 **Note:** There are known bugs on CentOS and Windows
 - [ ] Open sardanaeditor with macroserver name as argument.
