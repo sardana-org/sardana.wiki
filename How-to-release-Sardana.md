@@ -63,7 +63,7 @@ In the below table you can find the release managers of the previous releases:
    You may use the CI artifacts (e.g., from appveyor) and post the results in the comments
    of the corresponding issue.
 7. Once all reviews are cleared, update the date of the release in the
-   CHANGELOG.md, merge the PR and tag in master.
+   CHANGELOG.md and "what's new" in the docs, merge the PR and tag in master.
 8. Check that travis-ci correctly uploaded to PyPI (triggered by a tag push)
 
    Previously:
