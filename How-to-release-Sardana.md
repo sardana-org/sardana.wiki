@@ -77,12 +77,12 @@ In the below table you can find the release managers of the previous releases:
    >```
 9. Merge also the  `release-XXX` branch into develop, and bump the version of
    develop with `bumpversion patch`
-10. Complete GitHub release (upload artifacts, edit text)
+10. Complete GitHub release (upload artifacts, edit text (link "what's new" section in the docs))
 11. Create news in www.tango-controls.org
     1. On the News page click on Submit a news and fill up the form (if it doesn't work, try opening in new tab):
        * Title: New Release Of Sardana X.X.X (Jan|JulXX)
        * Ilustration: sardana or official logo (use png)
-       * Summary: short summary of the news (do not include the whole changelog here..)
+       * Summary: short summary of the news (do not include the whole changelog here - link "what's new" section)
        * Categories: Release
     2. After submitting click on Modify this content text of the area \<\<Content\>\> and provide detailes of the release e.g. changelog.
 12. Notify mailing lists (sardana-users@lists.sourceforge.net, sardana-devel@lists.sourceforge.net, info@tango-controls.org)
