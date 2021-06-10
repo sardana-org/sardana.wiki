@@ -20,18 +20,12 @@
    strings) and `src/sardana/requirements.py` (`__requires__` dictionary
    and taurus.core value).
 
-3. **In version > 3 this step is not needed anymore - man pages are static.**
-   The version numbers used in the man pages of the Sardana scripts are
-   bumped (you may use `taurus/doc/makeman` script executing it from the
-   doc directory e.g. `sardana/doc`) and committing the changes.
-   There is a known [problem with the spock version number](https://github.com/sardana-org/sardana/issues/518).
+3. Apply or develop the Hotfix and commit your changes.
 
-4. Apply or develop the Hotfix and commit your changes.
+4. Modify the CHANGELOG.md, see [this](http://keepachangelog.com), and commit your changes.
 
-6. Modify the CHANGELOG.md, see [this](http://keepachangelog.com), and commit your changes.
+5. Push the modifications to your fork and create a Pull Request [PR] to master branch.
 
-7. Push the modifications to your fork and create a Pull Request [PR] to master branch.
-
-8. Whenever the hotfix PR gets accepted into master two more actions needs to be done manually:
+6. Whenever the hotfix PR gets accepted into master two more actions needs to be done manually:
    * tag master with the hotfix version number e.g. `git tag -a 2.8.1` and push the tag to the upstream
    * the hotfix branch gets manually merged into develop and the version in develop branch get's bumped: `bumpversion patch`
