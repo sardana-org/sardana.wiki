@@ -22,7 +22,7 @@
 
 3. Apply or develop the Hotfix and commit your changes.
 
-4. Modify the CHANGELOG.md, see [this](http://keepachangelog.com), and commit your changes.
+4. Modify the `CHANGELOG.md` (see [this](http://keepachangelog.com)) and ["What's new?"](https://sardana-controls.org/news.html) docs, and commit your changes.
 
 5. Push the modifications to your fork and create a Pull Request [PR] to master branch.
 
