@@ -48,3 +48,8 @@ The purpose of this wiki page is to collect different recipes useful for the Sar
   ```
   4. In gdb issue `thread apply all py-bt`
 
+  Remember to have installed:
+  - gdb (not gdb-minimal)
+  - cppTango debug symbols
+  - PyTango debug symbols
+  - Python debug symbols
