@@ -46,4 +46,5 @@ The purpose of this wiki page is to collect different recipes useful for the Sar
   #1  0x00007fa95c91e914 in ?? () from /usr/lib/x86_64-linux-gnu/libzmq.so.5
   [...]
   ```
+  4. In gdb issue `thread apply all py-bt`
 
